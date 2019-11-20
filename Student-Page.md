@@ -8,3 +8,5 @@ The admin on the other side receives a notification of task posted as soon as it
 When the task has been assigned to staff, the request goes to the 'in progress' mode
 
 And marks complete when the task has been worked on
+
+The student can delete the request after its completed.
