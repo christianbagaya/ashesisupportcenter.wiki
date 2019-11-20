@@ -1,7 +1,7 @@
 # **GETTING STARTED**
 ## **USER ACCESS, ROLES AND PRIVILEGES**
 
-The users of this web application are the members of the Ashesi University community (students, administration and staff), who are involved in uploading of urgent requests and provide solutions for IT issues around campus. With this, each user is assigned a role. 
+The users of this web application are the members of the Ashesi University community (students, administration and staff), who are involved in uploading urgent requests and provide solutions for IT issues around campus. With this, each user is assigned a role. 
 
 **Below are the three main types of users, roles and their access rights:**
 * **Students:**The students are responsible for putting up the requests on the web application. They have the right to know the progress of the request, whether it has been completed or it is in progress.
