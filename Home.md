@@ -12,6 +12,7 @@ The users of this web application are the members of the Ashesi University commu
 Open any internet browser and type the following URL () on the browser's address bar.
 You then access the home page with three options (admin, staff, student). Choose the category you belong to before you can log in.
 Below is an image to illustrate the homepage.
+file:///C:/Users/Esther/Downloads/A1.PNG
 
 Upon clicking on the category you belong, you will be directed to the login page, asked to sign up if you do not have an account. This is illustrated below.
 
